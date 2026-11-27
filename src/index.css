@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0b0c0f;
+    color: #ece5d8;
+    font-family: 'Noto Sans Thai', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Cinzel', 'Noto Sans Thai', serif;
+}
+
+.font-mono-hud {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-shadow {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92), 0 0 12px rgba(0, 0, 0, 0.65);
+}
+
+/* Custom thin dark scrollbar for notebook modals */
+.swtc-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.swtc-scroll::-webkit-scrollbar-track {
+  background: rgba(12, 13, 17, 0.85);
+}
+.swtc-scroll::-webkit-scrollbar-thumb {
+  background: rgba(185, 74, 62, 0.45);
+  border-radius: 3px;
+}
+.swtc-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(214, 104, 83, 0.7);
+}
